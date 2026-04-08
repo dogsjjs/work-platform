@@ -1,3 +1,8 @@
+/* Tailwind 指令（由 PostCSS 处理） */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /* 全局基础样式 - 后续将由 Tailwind CSS 接管 */
 /* 暂时保留 reset 样式，待 Phase 3 配置 Tailwind 后此文件将被替换 */
 

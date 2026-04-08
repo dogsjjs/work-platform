@@ -1,0 +1,48 @@
+/* 全局配色（纯 CSS 版本） — 优先保证运行时可用性 */
+:root {
+  --color-primary: #2ec4b6;
+  --color-primary-600: #28b6a7;
+  --color-primary-400: #6fe1d9;
+  --color-secondary: #556672;
+  --color-accent: #dff9f7;
+  --color-bg: #f7fcfb;
+  --color-surface: #ffffff;
+  --color-border: #e9f3f2;
+  --color-text: #06121a;
+  --color-text-muted: #6b7280;
+  --color-muted: #cfdcdf;
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-subtle: 0 6px 18px rgba(16,24,32,0.06);
+  --transition-fast: 180ms cubic-bezier(.2,.8,.2,1);
+}
+
+.dark {
+  --color-primary: #40e0d0;
+  --color-primary-600: #1aa79b;
+  --color-primary-400: #66e9df;
+  --color-secondary: #9aa8ad;
+  --color-accent: #021818;
+  --color-bg: #071018;
+  --color-surface: #0b1a1a;
+  --color-border: #123233;
+  --color-text: #e6fefb;
+  --color-text-muted: #9aa6a6;
+  --color-muted: #233233;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #60a5fa;
+
+  --shadow-subtle: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* 便捷类示例 */
+.bg-surface { background: var(--color-surface); }
+.text-muted { color: var(--color-text-muted); }
