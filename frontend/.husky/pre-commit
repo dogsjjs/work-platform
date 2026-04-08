@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+
+# pre-commit: 对暂存文件执行 ESLint + Prettier 检查
+# Git hooks 从仓库根目录运行，需先切换到 frontend 目录
+cd "$(git rev-parse --show-toplevel)/frontend" && pnpm exec lint-staged
